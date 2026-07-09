@@ -1,10 +1,9 @@
-const firebaseConfig = {
-  apiKey: "AIzaSyCuXkdZVyoqKi0T8rweo2DWv-MUchQ2ndU",
-  authDomain: "duankt-8e779.firebaseapp.com",
-  projectId: "duankt-8e779",
-  storageBucket: "duankt-8e779.firebasestorage.app",
-  messagingSenderId: "109662472121",
-  appId: "1:109662472121:web:c1f63e660b96ece7435868",
-  measurementId: "G-6HT484W6VK"
-};
-
+{
+  "projectId": "duankt-8e779",
+  "appId": "1:109662472121:web:c1f63e660b96ece7435868",
+  "apiKey": "AIzaSyCuXkdZVyoqKi0T8rweo2DWv-MUchQ2ndU",
+  "authDomain": "duankt-8e779.firebaseapp.com",
+  "storageBucket": "duankt-8e779.firebasestorage.app",
+  "messagingSenderId": "109662472121",
+  "measurementId": "G-6HT484W6VK"
+}

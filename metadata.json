@@ -1,0 +1,6 @@
+{
+  "name": "Kế hoạch Kiếm tiền & Theo dõi Chi tiêu",
+  "description": "Ứng dụng giúp lên kế hoạch kiếm tiền từ nhiều nguồn, quản lý đòn bẩy, lập kế hoạch video đa nền tảng và theo dõi chi tiêu, doanh thu hàng ngày.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,9 +1,21 @@
-{
-  "projectId": "gen-lang-client-duankt-8e779",
-  "appId": "1:1057371379085:web:a02781cd6b596d103ed9c4",
-  "apiKey": "AIzaSyCsnZaRZS4c8Co7oArNGmMb5CRuGsZslZc",
-  "authDomain": "gen-lang-client-duankt-8e779.firebaseapp.com",
-  "storageBucket": "gen-lang-client-duankt-8e779.firebasestorage.app",
-  "messagingSenderId": "1057371379085",
-  "measurementId": ""
-}
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyCuXkdZVyoqKi0T8rweo2DWv-MUchQ2ndU",
+  authDomain: "duankt-8e779.firebaseapp.com",
+  projectId: "duankt-8e779",
+  storageBucket: "duankt-8e779.firebasestorage.app",
+  messagingSenderId: "109662472121",
+  appId: "1:109662472121:web:c1f63e660b96ece7435868",
+  measurementId: "G-6HT484W6VK"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
